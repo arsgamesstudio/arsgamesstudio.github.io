@@ -3,7 +3,7 @@
   "games": [
     {
       "package": "com.cube.online",
-      "label": { "en": "Cube play", "ru": "Куб играть" },
+      "label": { "en": "Куб - Play Free", "ru": "Куб - Играть бесплатно" },
       "picture": "ico.png"
     }
   ]
